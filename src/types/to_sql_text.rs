@@ -137,7 +137,10 @@ impl_to_sql_text!(i8);
 impl_to_sql_text!(i16);
 impl_to_sql_text!(i32);
 impl_to_sql_text!(i64);
+impl_to_sql_text!(u8);
+impl_to_sql_text!(u16);
 impl_to_sql_text!(u32);
+impl_to_sql_text!(u64);
 impl_to_sql_text!(char);
 
 impl ToSqlText for f32 {
